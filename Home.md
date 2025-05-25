@@ -1,4 +1,4 @@
-Welcome to the varztai wiki!
+Sveiki atvykę į varztai komandos wiki!
 
 # Darbą atliko: 
 * Karolis Babilius: kodo rašytojas, 
