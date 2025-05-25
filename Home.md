@@ -22,16 +22,16 @@ Sukurtas blackjack žaidimas, kuris skirtas visiems norintiems smagiai praleisti
 
 # Vartotojo dokumentacija
 
-### Vartotojas atsiranda prisijungimo puslapyje.
+Vartotojas atsiranda prisijungimo puslapyje.
 
-### ![image](https://github.com/user-attachments/assets/2b49e928-d76b-4278-8eb6-77ab172515be)
+![image](https://github.com/user-attachments/assets/2b49e928-d76b-4278-8eb6-77ab172515be)
 ***
-#### Vartotojas suveda prisijungimo duomenis, o jei neturi paskyros spaudžia registruotis.
+Vartotojas suveda prisijungimo duomenis, o jei neturi paskyros spaudžia registruotis.
 
 ![image](https://github.com/user-attachments/assets/2f385433-b9bb-429e-9a26-e07ac69f0f21)
 
 ***
-#### Po sėkmingos registracijos ar prisijungimo, vartotojas nukreipiamas į žaidimo pagrindinį puslapį. Iš ten jis gali pasirinkti ką nori daryti, pavyzdžiui:
+Po sėkmingos registracijos ar prisijungimo, vartotojas nukreipiamas į žaidimo pagrindinį puslapį. Iš ten jis gali pasirinkti ką nori daryti, pavyzdžiui:
 * Žaisti žaidimą
 * Pažiūrėti savo profilį
 * Nueiti į nustatymus
@@ -41,13 +41,13 @@ Sukurtas blackjack žaidimas, kuris skirtas visiems norintiems smagiai praleisti
 ![image](https://github.com/user-attachments/assets/2c5ae7ac-b2f0-4065-b27e-0e799c545f3d)
 
 ***
-#### Nuėjus į profilio puslapį, galime matyti:
+Nuėjus į profilio puslapį, galime matyti:
 * El. paštą
 * Slapyvardį
 * Turimas pajamas
 * Žaidimo statistiką (laimėjimų/pralaimėjimų/žaistų žaidimų kiekiai)
 
-### Taip pat galima papildyti savo pajamas spaudžiant „Papildyti“, reikės pasirinkti banką bei norimą papildymo sumą.
+Taip pat galima papildyti savo pajamas spaudžiant „Papildyti“, reikės pasirinkti banką bei norimą papildymo sumą.
 
-### ![image](https://github.com/user-attachments/assets/442b0190-cbd2-4cd4-81a5-957e7108d15e)
+![image](https://github.com/user-attachments/assets/442b0190-cbd2-4cd4-81a5-957e7108d15e)
 
