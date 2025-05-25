@@ -1,7 +1,7 @@
 Sveiki atvykę į varztai komandos wiki!
 
 # Darbą atliko: 
-* Karolis Babilius: kodo rašytojas, 
+* Karolis Babilius: kodo rašytojas, garso dizaineris. 
 * Mantas Žernys: kodo rašytojas, dizaineris.
 * Aironas Ivanauskas: kodo rašytojas, testuotojas.
 * Rokas Kaziulis: kodo rašytojas.
