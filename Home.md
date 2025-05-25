@@ -6,19 +6,39 @@ Sveiki atvykę į varztai komandos „Blackjack“ žaidimo wiki!
 * Aironas Ivanauskas: kodo rašytojas, testuotojas.
 * Rokas Kaziulis: kodo rašytojas.
 
+***
+
 # Pasirinktos programos
 * Discord – bendravimui.
 * Jira – darbų tvarkaraščiui.
 * GitHub – failų saugykla.
 * Visual studio code - produkto kūrimui.
 
+***
+
 # Projekto trumpas aprašymas
 Sukurtas blackjack žaidimas, kuris skirtas visiems norintiems smagiai praleisti laiką.
 Žaidėjas atsisėda prie staliuko, gauna korta ir turi parinkti prašyti dar vienos kortos ar likti su esamu kortų kiekiu, tada dalintojas daro tą patį. Taškai žaidime skaičiuojasi labai nesunkiai. Kiekviena skaičiaus korta yra verta tiek taškų, koks skaičius yra ant kortos. Visi paveiksliukai verti 10 taškų, o tūzas 1 arba 11. Vienas iš žaidimo tikslų yra surinkti 21 tašką, jeigu surenkama 22 ir daugiau – žaidėjas iš karto pralaimi. Dažnai žaidėjai siekia surinkti 21 tašką ir pamiršta, kad pagrindinis tikslas yra nugalėti dalintoją. Tai reiškia, kad šiame žaidime jūs galite laimėti turėdami ir 17, 19 ar 13 taškų. Geriau būti aktyviam su mažiau taškų nei surinkti daugiau nei 21 ir iš karto pralaimėti.
 
+***
+
 # Testavimas
 
-.....
+![image](https://github.com/user-attachments/assets/2c87fd7c-7616-4673-86f4-4fb095644326)
+
+![image](https://github.com/user-attachments/assets/7afdb8d9-d9dd-415a-bf87-e99f0e54380e)
+
+![image](https://github.com/user-attachments/assets/42c07fc7-2b3c-4e9a-a485-73d3522c5fd5)
+
+![image](https://github.com/user-attachments/assets/08715e72-4bb5-4d2a-94ca-1f14ce83d8d1)
+
+![image](https://github.com/user-attachments/assets/721f4efc-dd4c-4f41-814d-6720d76a1197)
+
+![image](https://github.com/user-attachments/assets/2cac5489-d02e-477a-9edd-9b8f3273e31b)
+
+![image](https://github.com/user-attachments/assets/2deb1a21-7f29-46d4-a72c-1876596c980d)
+
+***
 
 # Vartotojo dokumentacija
 
