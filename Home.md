@@ -56,4 +56,9 @@ Nustatymų puslapyje galime keisti savo slapyvardį.
 
 ![image](https://github.com/user-attachments/assets/09deb999-ab79-40f8-bcbd-8feaa430f623)
 
+***
+Taisyklių skiltyje matome Blackjack žaidimo taisykles.
+
+![image](https://github.com/user-attachments/assets/1d4cf987-3488-41c6-ad55-87cb91f42b13)
+
 
