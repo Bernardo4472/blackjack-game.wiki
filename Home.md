@@ -76,3 +76,12 @@ Dar yra galimybė valdyti muzikos garsumą.
 
 ![image](https://github.com/user-attachments/assets/99c2e677-0877-4ae5-9b8a-28ba01b6be27)
 
+***
+Jei norime patekti į kitą kambarį, galime suvesti Room ID:
+
+![image](https://github.com/user-attachments/assets/c6982cd8-3d1d-40cc-ae84-a191ca54a17b)
+
+Prisijungus į kambarį jau matome abu žaidėjus:
+
+![image](https://github.com/user-attachments/assets/e8a09799-84a6-4ed3-bc37-1993507651c9)
+
