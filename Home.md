@@ -30,3 +30,5 @@ Sukurtas blackjack žaidimas, kuris skirtas visiems norintiems smagiai praleisti
 
 ![image](https://github.com/user-attachments/assets/2f385433-b9bb-429e-9a26-e07ac69f0f21)
 
+***
+
