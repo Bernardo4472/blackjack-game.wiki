@@ -1,1 +1,1 @@
-Komanda varžštai
+Komanda varžtai
