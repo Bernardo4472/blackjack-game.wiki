@@ -91,7 +91,7 @@ Paspaudus „Žaisti“ atsirandame kitame puslapyje, kur galima:
 ***
 Sukūrus naują kambarį patenkame į žaidimo sceną:
 
-Čia galime pasirinkti statymo sumą ir pradėti žaidimą. Taip pat yra „Room ID“, kurį galima dalintis su kitais, kad galėtų prisijungti į ta patį kambarį.
+Čia galime pasirinkti statymo sumą ir pradėti žaidimą. Taip pat yra „Room ID“, kuriuo galima dalintis su kitais, kad galėtumėme prisijungti į ta patį kambarį.
 Dar yra galimybė valdyti muzikos garsumą.
 
 ![image](https://github.com/user-attachments/assets/99c2e677-0877-4ae5-9b8a-28ba01b6be27)
