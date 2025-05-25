@@ -25,7 +25,7 @@ Sukurtas blackjack žaidimas, kuris skirtas visiems norintiems smagiai praleisti
 ### Vartotojas atsiranda prisijungimo puslapyje.
 
 ### ![image](https://github.com/user-attachments/assets/2b49e928-d76b-4278-8eb6-77ab172515be)
-
+***
 #### Vartotojas suveda prisijungimo duomenis, o jei neturi paskyros spaudžia registruotis.
 
 ![image](https://github.com/user-attachments/assets/2f385433-b9bb-429e-9a26-e07ac69f0f21)
