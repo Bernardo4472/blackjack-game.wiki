@@ -68,3 +68,8 @@ Paspaudus „Žaisti“ atsirandame kitame puslapyje, kur galima:
 
 ![image](https://github.com/user-attachments/assets/ba9f80cd-f180-410d-824b-a1400a6dd941)
 
+***
+Sukūrus naują kambarį patenkame į žaidimo sceną:
+
+![image](https://github.com/user-attachments/assets/99c2e677-0877-4ae5-9b8a-28ba01b6be27)
+
