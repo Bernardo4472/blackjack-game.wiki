@@ -1,6 +1,6 @@
 # Pirmas sprintas
 
-SCRUM-9  | Sukurti GITHUB workspace 
+SCRUM-9  | Sukurti GITHUB workspace.
 SCRUM-4  | Sukurti piktogramą 
 SCRUM-16 | Sukurti katalogą failam 
 SCRUM-18 | Sukurti Node.js serverį su Express ir WebSockets 
