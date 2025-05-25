@@ -1,4 +1,4 @@
-Sveiki atvykę į varztai komandos wiki!
+Sveiki atvykę į varztai komandos „Blackjack“ žaidimo wiki!
 
 # Darbą atliko: 
 * Karolis Babilius: kodo rašytojas, garso dizaineris. 
