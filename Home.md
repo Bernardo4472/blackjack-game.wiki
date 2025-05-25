@@ -19,3 +19,5 @@ Sukurtas blackjack žaidimas, kuris skirtas visiems norintiems smagiai praleisti
 # Testavimas
 
 .....
+
+# Vartotojo dokumentacija
