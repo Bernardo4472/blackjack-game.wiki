@@ -47,5 +47,7 @@ Sukurtas blackjack žaidimas, kuris skirtas visiems norintiems smagiai praleisti
 * Turimas pajamas
 * Žaidimo statistiką (laimėjimų/pralaimėjimų/žaistų žaidimų kiekiai)
 
+### Taip pat galima papildyti savo pajamas spaudžiant „Papildyti“, reikės pasirinkti banką bei norimą papildymo sumą.
+
 ### ![image](https://github.com/user-attachments/assets/442b0190-cbd2-4cd4-81a5-957e7108d15e)
 
