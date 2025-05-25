@@ -61,4 +61,10 @@ Taisyklių skiltyje matome Blackjack žaidimo taisykles.
 
 ![image](https://github.com/user-attachments/assets/1d4cf987-3488-41c6-ad55-87cb91f42b13)
 
+***
+Paspaudus „Žaisti“ atsirandame kitame puslapyje, kur galima:
+* Sukurti naują kambarį
+* Prisijungti į kažkieno sukurtą kambarį įvedant ID
+
+![image](https://github.com/user-attachments/assets/ba9f80cd-f180-410d-824b-a1400a6dd941)
 
