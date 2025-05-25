@@ -6,7 +6,7 @@ Mantas Žernys: kodo rašytojas, dizaineris.
 Aironas Ivanauskas: kodo rašytojas, testuotojas.
 Rokas Kaziulis: kodo rašytojas.
 
-Pasirinktos programos
+Pasirinktos programos:
 Discord – bendravimui.
 Jira – darbų tvarkaraščiui.
 GitHub – failų saugykla.
