@@ -55,5 +55,6 @@ Taip pat galima papildyti savo pajamas spaudžiant „Papildyti“, reikės pasi
 Nustatymų puslapyje galime keisti:
 * Savo slapyvardį
 * Slaptažodį
+
 ![image](https://github.com/user-attachments/assets/f4734b09-21c4-4c73-a2a4-cbdd64e7df09)
 
