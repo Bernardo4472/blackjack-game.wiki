@@ -49,9 +49,9 @@ SCRUM-59 | Sukurti API endpoint'ą statymams
 
 # Ketvirtas sprintas
 
-SCRUM-65 | Pridėti žetonų statymo kiekius 
+SCRUM-65  | Pridėti žetonų statymo kiekius 
 SCRUM-110 | Pertvarkyti mainscene 
-SCRUM-60 | Sukurti pergalių ir pralaimėjimų statistikos lentelę 
+SCRUM-60  | Sukurti pergalių ir pralaimėjimų statistikos lentelę 
 SCRUM-111 | Išsaugoti pergalių ir pralaimėjimų statistika 
 SCRUM-112 | Profilio puslapyje rodyti žaidėjo statistiką 
 SCRUM-113 | Sutvarkyti nustatymų ir taisyklių puslapius 
@@ -66,6 +66,24 @@ SCRUM-120 | Sutvarkyti kelius tarp puslapių
 
 # Penktas sprintas
 
-# Šeštas sprintasKey
+SCRUM-61  | Sukurti žaidėjo statistikos duomenų saugojimas.
+SCRUM-62  | Pridėti vizualų rezultatų atvaizdavimą 
+SCRUM-121 | Sukurti join ir create room puslapį 
+SCRUM-122 | Įdėti background muzika 
+SCRUM-102 | Sukurti lobby sistemą 
+SCRUM-98  | Sukurti WebSockets multiplayer serverį 
+SCRUM-123 | Sutvarkyti login ir register stilius 
+SCRUM-108 | Pridėti dinamišką žaidėjų kortų ir statymų atvaizdavimą 
+SCRUM-100 | Sukurti player-action event’ą veiksmams siųsti
+SCRUM-124 | Nustatymuose leidžia pakeisti prisijungimo duomenis 
+SCRUM-125 | Muzikos įsijungimas 
+SCRUM-126 | Prijungti sąskaitos papildymą
 
+# Šeštas sprintas
 
+SCRUM-127 | Padaryti garso slider 
+SCRUM-128 | Padaryti sąskaitos backend 
+SCRUM-129 | Leistų keisti fono muzika 
+SCRUM-130 | Sujungti nustatymų frontend ir backend 
+SCRUM-88  | Paleisti žaidimą internete 
+SCRUM-131 | Globaliai išsaugomi duomenys
